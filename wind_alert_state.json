@@ -1,1 +1,1 @@
-{"summary_slot": "2026-12-30-6", "days": {"2026-12-30": {"good": false, "alerted": false, "stages": []}, "2026-12-31": {"good": false, "alerted": false, "stages": []}, "2027-01-01": {"good": false, "alerted": false, "stages": []}}}
+{"summary_slot": "2026-12-31-0", "days": {"2026-12-31": {"good": false, "alerted": false, "stages": []}, "2027-01-01": {"good": false, "alerted": false, "stages": []}, "2027-01-02": {"good": true, "alerted": true, "stages": [2]}}}
